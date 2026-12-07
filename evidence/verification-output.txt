@@ -1,0 +1,14 @@
+=== SECRET PERMISSIONS ===
+PASS: Read demo-a (HTTP 200)
+PASS: Read demo-b denied (HTTP 403)
+PASS: Update demo-a denied (HTTP 403)
+PASS: Update demo-b denied (HTTP 403)
+
+=== ACL ADMINISTRATION ===
+PASS: List ACL policies denied (HTTP 403)
+PASS: Read existing ACL policy denied (HTTP 403)
+PASS: Create ACL policy denied (HTTP 403)
+PASS: Update ACL policy denied (HTTP 403)
+PASS: Delete ACL policy denied (HTTP 403)
+
+ALL CHECKS PASSED

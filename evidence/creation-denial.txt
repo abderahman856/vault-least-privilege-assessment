@@ -1,0 +1,8 @@
+# Secret Creation Denial Tests
+
+The restricted token was tested before either secret existed.
+
+- Create secret/demo-a: Denied (HTTP 403)
+- Create secret/demo-b: Denied (HTTP 403)
+
+Both attempts were denied as expected.
